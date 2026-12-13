@@ -1,0 +1,21 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Database temporary files
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Other
+.DS_Store

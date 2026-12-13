@@ -1,0 +1,19 @@
+﻿@page "{hall?}"
+@model CinemaSite.Pages.Halls.Info.IndexModel
+
+@{
+    ViewData["Title"] = "Інформація про зал";
+}
+
+<div class="text-center">
+    <h1>Інформація про кінотеатр</h1>
+
+    @if (string.IsNullOrEmpty(Model.Hall))
+    {
+        <p>Вкажіть назву залу в адресному рядку.</p>
+    }
+    else
+    {
+        <h2>Інформація про: @Model.Hall</h2>
+    }
+</div>

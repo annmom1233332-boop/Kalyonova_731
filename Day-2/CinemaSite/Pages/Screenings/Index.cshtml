@@ -1,0 +1,36 @@
+﻿@page
+@model CinemaSite.Pages.Screenings.IndexModel
+
+@{
+    ViewData["Title"] = "Сеанси";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Кіносеанси</h1>
+    <p>Переглядайте актуальний розклад кіносеансів нашого кінотеатру.</p>
+</div>
+
+<div class="container mt-4">
+    <h2>Розклад сеансів</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Назва фільму</th>
+                <th>Зал</th>
+                <th>Час початку</th>
+                <th>Ціна квитка</th>
+                <th>Вільні місця</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Приклад фільму</td>
+                <td>Зал 1</td>
+                <td>18.12.2026 18:00</td>
+                <td>150 грн</td>
+                <td>50</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
