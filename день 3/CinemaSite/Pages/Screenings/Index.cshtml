@@ -1,0 +1,86 @@
+﻿@page
+@model CinemaSite.Pages.Screenings.IndexModel
+
+@{
+    ViewData["Title"] = "Сеанси";
+    string view = Request.Query["view"] == "cards" ? "cards" : "table";
+}
+
+<div class="text-center mb-4">
+    <h1 class="display-4">Кіносеанси</h1>
+    <p>Переглядайте актуальний розклад кіносеансів нашого кінотеатру.</p>
+</div>
+
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+    <h2>Розклад сеансів (@Model.Screenings.Count)</h2>
+
+    <div class="btn-group">
+        <a class="btn btn-outline-primary @(view == "table" ? "active" : "")"
+           asp-route-view="table">
+            Таблиця
+        </a>
+
+        <a class="btn btn-outline-primary @(view == "cards" ? "active" : "")"
+           asp-route-view="cards">
+            Картки
+        </a>
+    </div>
+</div>
+
+@if (Model.Screenings.Count == 0)
+{
+    <div class="alert alert-info">
+        Наразі кіносеансів немає.
+    </div>
+}
+else if (view == "cards")
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+        @foreach (var s in Model.Screenings)
+        {
+            <div class="col">
+                <partial name="_ScreeningCard" model="s" />
+            </div>
+        }
+    </div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>№</th>
+                    <th>Назва фільму</th>
+                    <th>Зал</th>
+                    <th>Час початку</th>
+                    <th class="text-end">Ціна квитка</th>
+                    <th class="text-end">Вільні місця</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var s in Model.Screenings)
+                {
+                    <tr class="@(s.FreeSeats == 0 ? "table-danger" : "")">
+                        <td>@s.Id</td>
+                        <td>@s.MovieTitle</td>
+                        <td>@s.HallName</td>
+                        <td>@s.StartTime.ToString("dd.MM.yyyy HH:mm")</td>
+                        <td class="text-end">@s.TicketPrice.ToString("N2") грн</td>
+                        <td class="text-end">
+                            @if (s.FreeSeats == 0)
+                            {
+                                <span class="badge bg-danger">Аншлаг</span>
+                            }
+                            else
+                            {
+                                @s.FreeSeats
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

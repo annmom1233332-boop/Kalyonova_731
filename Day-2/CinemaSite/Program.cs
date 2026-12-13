@@ -1,4 +1,3 @@
-
 // Створює об'єкт для налаштування вебзастосунку.
 var builder = WebApplication.CreateBuilder(args);
 
