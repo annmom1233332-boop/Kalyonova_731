@@ -1,0 +1,32 @@
+﻿@model CinemaSite.Models.Screening
+
+<div class="card h-100 shadow-sm screening-card">
+    <div class="card-body">
+        <h5 class="card-title">@Model.MovieTitle</h5>
+
+        <p class="card-text mb-1">
+            <strong>Зал:</strong> @(Model.Hall?.Name ?? $"Зал #{Model.HallId}")
+        </p>
+
+        <p class="card-text mb-1">
+            <strong>Початок:</strong>
+            @Model.StartTime.ToString("dd.MM.yyyy HH:mm")
+        </p>
+
+        <p class="card-text mb-1">
+            <strong>Ціна квитка:</strong>
+            @Model.TicketPrice.ToString("N2") грн
+        </p>
+
+        @if (Model.FreeSeats == 0)
+        {
+            <span class="badge bg-danger">Аншлаг</span>
+        }
+        else
+        {
+            <p class="card-text">
+                <strong>Вільні місця:</strong> @Model.FreeSeats
+            </p>
+        }
+    </div>
+</div>

@@ -1,0 +1,79 @@
+﻿@page "{id:int}"
+@model CinemaSite.Pages.Screenings.DetailsModel
+@if (TempData["Message"] is string message)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @message
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<div class="card shadow-sm mt-4">
+    <div class="card-header">
+        Бронювання квитків
+    </div>
+    <div class="card-body">
+        <form method="post" asp-page-handler="Book" asp-route-id="@Model.Screening.Id" class="row g-3 align-items-end">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="col-md-4">
+                <label asp-for="CustomerName" class="form-label">Ім'я / Контакт</label>
+                <input asp-for="CustomerName" class="form-control" placeholder="Наприклад, Олена" />
+                <span asp-validation-for="CustomerName" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-3">
+                <label asp-for="SeatsToBook" class="form-label">Кількість квитків</label>
+                <input asp-for="SeatsToBook" type="number" min="1" max="50" class="form-control" />
+                <span asp-validation-for="SeatsToBook" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-3">
+                <button type="submit"
+                        class="btn btn-success w-100"
+                        disabled="@(Model.Screening.FreeSeats <= 0)">
+                    Забронювати
+                </button>
+            </div>
+        </form>
+
+        @if (Model.ActiveBookings.Any())
+        {
+            <hr />
+            <h5 class="mb-3">Активні бронювання</h5>
+            <div class="table-responsive">
+                <table class="table table-sm table-striped align-middle">
+                    <thead>
+                        <tr>
+                            <th>Користувач</th>
+                            <th>Квитків</th>
+                            <th>Час (UTC)</th>
+                            <th>Дія</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var b in Model.ActiveBookings)
+                        {
+                            <tr>
+                                <td>@b.CustomerName</td>
+                                <td>@b.SeatsCount</td>
+                                <td>@b.CreatedAt.ToString("dd.MM.yyyy HH:mm")</td>
+                                <td>
+                                    <form method="post"
+                                          asp-page-handler="CancelBooking"
+                                          asp-route-id="@Model.Screening.Id"
+                                          asp-route-bookingId="@b.Id"
+                                          class="d-inline">
+                                        <button type="submit" class="btn btn-outline-danger btn-sm">
+                                            Скасувати бронювання
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </div>
+</div>
