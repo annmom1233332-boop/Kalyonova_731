@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OPAM\\CinemaSite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\models\\screening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:models\\screening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\_screeningcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\_screeningcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\models\\screeningstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:models\\screeningstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\screenings\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\screenings\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\halls\\info\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\halls\\info\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\halls\\info\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\halls\\info\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\about.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\about.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\contacts.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\contacts.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\pages\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:pages\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kalyonova_731\\Kalyonova_731\\Day-2\\CinemaSite\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|d:\\opam\\cinemasite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76E53CA5-3ECD-80D6-C936-1507FAE57897}|CinemaSite.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\Create.cshtml.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Screenings\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T23:11:46.143Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\Create.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Screenings\\Create.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvzAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T23:11:25.621Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\Details.cshtml.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Screenings\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T23:09:36.013Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\Details.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Screenings\\Details.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAADgvxQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T23:09:08.634Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScreeningStore.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Models\\ScreeningStore.cs",
+              "RelativeDocumentMoniker": "Models\\ScreeningStore.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Models\\ScreeningStore.cs",
+              "RelativeToolTip": "Models\\ScreeningStore.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T23:02:17.76Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-13T22:36:46.027Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ScreeningCard.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\_ScreeningCard.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\_ScreeningCard.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\_ScreeningCard.cshtml",
+              "RelativeToolTip": "Pages\\Screenings\\_ScreeningCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T22:34:10.908Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\Index.cshtml.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Screenings\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T22:20:09.49Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T22:15:49.44Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Screening.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Models\\Screening.cs",
+              "RelativeDocumentMoniker": "Models\\Screening.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Models\\Screening.cs",
+              "RelativeToolTip": "Models\\Screening.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T22:14:21.565Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Kalyonova_731\\Kalyonova_731\\Day-2\\CinemaSite\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\Kalyonova_731\\Kalyonova_731\\Day-2\\CinemaSite\\Program.cs",
+              "ToolTip": "D:\\Kalyonova_731\\Kalyonova_731\\Day-2\\CinemaSite\\Program.cs",
+              "RelativeToolTip": "..\\..\\Kalyonova_731\\Kalyonova_731\\Day-2\\CinemaSite\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T21:22:25.202Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:09:00.719Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Halls\\Info\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Halls\\Info\\Index.cshtml.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Halls\\Info\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Halls\\Info\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T20:06:04.246Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Halls\\Info\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Halls\\Info\\Index.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Halls\\Info\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Halls\\Info\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T20:05:18.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Contacts.cshtml.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Contacts.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Contacts.cshtml.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Contacts.cshtml.cs",
+              "RelativeToolTip": "Pages\\Contacts.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:56:34.478Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "About.cshtml.cs",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\About.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\About.cshtml.cs",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\About.cshtml.cs",
+              "RelativeToolTip": "Pages\\About.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T19:56:02.115Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Contacts.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Contacts.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Contacts.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Contacts.cshtml",
+              "RelativeToolTip": "Pages\\Contacts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T19:55:03.349Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\About.cshtml",
+              "RelativeDocumentMoniker": "Pages\\About.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\About.cshtml",
+              "RelativeToolTip": "Pages\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T19:51:57.687Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Screenings\\Index.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Screenings\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Screenings\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAADgv0MAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T19:47:43.789Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\OPAM\\CinemaSite\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\OPAM\\CinemaSite\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwvzwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T19:41:57.985Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
