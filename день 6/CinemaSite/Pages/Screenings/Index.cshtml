@@ -1,0 +1,34 @@
+﻿@page
+@model CinemaSite.Pages.Halls.IndexModel
+
+@{
+    ViewData["Title"] = "Зали кінотеатру";
+}
+
+<h1 class="mb-3">Зали кінотеатру</h1>
+
+<div class="mb-3">
+    <a asp-page="/Screenings/Index" class="btn btn-outline-primary">До розкладу сеансів</a>
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Назва залу</th>
+            <th>Кількість місць</th>
+            <th>3D</th>
+            <th>Кількість сеансів</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var h in Model.Halls)
+        {
+            <tr>
+                <td>@h.Name</td>
+                <td>@h.Seats</td>
+                <td>@(h.Is3D ? "Так" : "Ні")</td>
+                <td>@h.ScreeningsCount</td>
+            </tr>
+        }
+    </tbody>
+</table>
