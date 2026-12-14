@@ -1,0 +1,112 @@
+﻿@page
+@model CinemaSite.Pages.Screenings.CreateModel
+
+@{
+    ViewData["Title"] = "Додавання сеансу";
+}
+
+<h1 class="mb-4">Додавання нового кіносеансу</h1>
+
+<div class="card shadow-sm" style="max-width: 650px;">
+    <div class="card-body">
+
+        <form method="post">
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3">
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Screening.MovieTitle"
+                       class="form-label">
+                    Назва фільму
+                </label>
+
+                <input asp-for="Screening.MovieTitle"
+                       class="form-control"
+                       placeholder="Введіть назву фільму" />
+
+                <span asp-validation-for="Screening.MovieTitle"
+                      class="text-danger">
+                </span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Screening.HallName"
+                       class="form-label">
+                    Назва кінозалу
+                </label>
+
+                <input asp-for="Screening.HallName"
+                       class="form-control"
+                       placeholder="Наприклад, Зал 1" />
+
+                <span asp-validation-for="Screening.HallName"
+                      class="text-danger">
+                </span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Screening.StartTime"
+                       class="form-label">
+                    Дата та час початку
+                </label>
+
+                <input asp-for="Screening.StartTime"
+                       asp-format="{0:yyyy-MM-ddTHH:mm}"
+                       type="datetime-local"
+                       class="form-control" />
+
+                <span asp-validation-for="Screening.StartTime"
+                      class="text-danger">
+                </span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Screening.TicketPrice"
+                       class="form-label">
+                    Ціна квитка (грн)
+                </label>
+
+                <input asp-for="Screening.TicketPrice"
+                       type="number"
+                       step="0.01"
+                       class="form-control" />
+
+                <span asp-validation-for="Screening.TicketPrice"
+                      class="text-danger">
+                </span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Screening.FreeSeats"
+                       class="form-label">
+                    Кількість вільних місць
+                </label>
+
+                <input asp-for="Screening.FreeSeats"
+                       type="number"
+                       class="form-control" />
+
+                <span asp-validation-for="Screening.FreeSeats"
+                      class="text-danger">
+                </span>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-success">
+                    Додати сеанс
+                </button>
+
+                <a asp-page="Index" class="btn btn-secondary">
+                    Скасувати
+                </a>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
