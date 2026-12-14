@@ -1,0 +1,61 @@
+﻿@page
+@model CinemaSite.Pages.Screenings.IndexModel
+
+@{
+    ViewData["Title"] = "Кінопокази";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Кінопокази</h1>
+    <a asp-page="Create" class="btn btn-primary btn-sm">
+        Додати кінопоказ
+    </a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th>@Html.DisplayNameFor(model => model.Screenings[0].MovieTitle)</th>
+                        <th>@Html.DisplayNameFor(model => model.Screenings[0].Hall)</th>
+                        <th>@Html.DisplayNameFor(model => model.Screenings[0].StartTime)</th>
+                        <th>@Html.DisplayNameFor(model => model.Screenings[0].TicketPrice)</th>
+                        <th>@Html.DisplayNameFor(model => model.Screenings[0].FreeSeats)</th>
+                        <th>Дії</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.Screenings)
+                    {
+                        <tr>
+                            <td>@item.MovieTitle</td>
+                            <td>@item.Hall?.Name</td>
+                            <td>@item.StartTime.ToString("dd.MM.yyyy HH:mm")</td>
+                            <td>@item.TicketPrice.ToString("N2") грн</td>
+                            <td>@item.FreeSeats</td>
+                            <td>
+                                <a asp-page="Edit"
+                                   asp-route-id="@item.Id"
+                                   class="btn btn-warning btn-sm">
+                                    Редагувати
+                                </a>
+                                <a asp-page="Delete"
+                                   asp-route-id="@item.Id"
+                                   class="btn btn-danger btn-sm">
+                                    Видалити
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        @if (!Model.Screenings.Any())
+        {
+            <p class="text-muted mb-0">Кінопоказів поки немає.</p>
+        }
+    </div>
+</div>
