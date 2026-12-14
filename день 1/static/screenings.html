@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema — Кіносеанси</title>
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header>
+    <nav class="menu">
+        <a href="index.html">Головна</a>
+        <a href="screenings.html" class="active">Кіносеанси</a>
+        <a href="halls.html">Зали</a>
+        <a href="about.html">Про нас</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Розклад кіносеансів</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>№</th>
+                <th>Фільм</th>
+                <th>Зал</th>
+                <th>Дата та час</th>
+                <th>Ціна</th>
+                <th>Вільні місця</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr><td>1</td><td>Аватар</td><td>Зал 1</td><td>15.12.2026 14:00</td><td>180 грн</td><td>35</td></tr>
+            <tr><td>2</td><td>Дюна</td><td>Зал 2</td><td>15.12.2026 16:30</td><td>200 грн</td><td>22</td></tr>
+            <tr><td>3</td><td>Інтерстеллар</td><td>Зал 3</td><td>15.12.2026 18:00</td><td>160 грн</td><td>18</td></tr>
+            <tr><td>4</td><td>Ваяна</td><td>Зал 1</td><td>15.12.2026 19:30</td><td>150 грн</td><td>40</td></tr>
+            <tr><td>5</td><td>Думками навиворіт</td><td>Зал 2</td><td>15.12.2026 20:00</td><td>170 грн</td><td>15</td></tr>
+        </tbody>
+    </table>
+
+    <section class="form-section">
+        <h2>Додати кіносеанс</h2>
+
+        <form action="https://httpbin.org/post" method="post">
+
+            <label for="movie">Назва фільму</label>
+            <input id="movie" name="MovieTitle" required maxlength="100">
+
+            <label for="hall">Зал</label>
+            <select id="hall" name="HallId" required>
+                <option value="1">Зал 1</option>
+                <option value="2">Зал 2</option>
+                <option value="3">Зал 3</option>
+            </select>
+
+            <label for="date">Дата і час</label>
+            <input id="date" name="ScreeningDate" type="datetime-local" required>
+
+            <label for="price">Ціна квитка (грн)</label>
+            <input id="price" name="TicketPrice" type="number" min="1" max="2000" required>
+
+            <label for="seats">Вільні місця</label>
+            <input id="seats" name="AvailableSeats" type="number" min="0" max="300" required>
+
+            <label for="code">Код сеансу</label>
+            <input id="code" name="ScreeningCode" pattern="SC-[0-9]{3}" title="Формат SC-123" required placeholder="SC-123">
+
+            <button type="submit">Додати сеанс</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    © 2026 Cinema
+</footer>
+
+</body>
+</html>
+
